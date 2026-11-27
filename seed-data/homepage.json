@@ -1,0 +1,216 @@
+{
+ "fa": {
+  "hero": {
+   "tag": "تولیدکننده بطری پلی‌اتیلن",
+   "title": "بطری و گالن پلاستیکی برای برندهای در حال رشد.",
+   "description": "بطری ۵۰۰ میلی‌لیتری تا گالن ۵ لیتری\nاز جنس HDPE برای صنایع غذایی\nو شوینده",
+   "steps": [
+    {
+     "text": "+ طراحی قالب"
+    },
+    {
+     "text": "+ تولید"
+    },
+    {
+     "text": "+ تحویل"
+    }
+   ],
+   "primaryButton": "مشاهده محصولات",
+   "secondaryButton": "سفارش در واتساپ"
+  },
+  "marquee": [
+   {
+    "text": "پلی‌اتیلن"
+   },
+   {
+    "text": "HDPE"
+   },
+   {
+    "text": "بطری"
+   },
+   {
+    "text": "گالن"
+   }
+  ],
+  "about": {
+   "heading": "درباره ساروپل",
+   "text": "ما **بطری پلی‌اتیلن** می‌سازیم؛ با ظرفیت دقیق، ضخامت یکنواخت و دهانه استاندارد. [متن معرفی شرکت، سال تأسیس و شهر کارخانه را اینجا بنویسید.]",
+   "items": [
+    {
+     "label": "مواد اولیه",
+     "title": "پلی‌اتیلن HDPE و LDPE",
+     "body": "از پلی‌اتیلن سنگین (HDPE) برای بطری‌های مقاوم و از پلی‌اتیلن سبک (LDPE) برای محصولات انعطاف‌پذیر استفاده می‌کنیم. جنس مناسب را با توجه به محتوای بطری پیشنهاد می‌دهیم.",
+     "chips": [
+      {
+       "text": "مقاوم در برابر ضربه"
+      },
+      {
+       "text": "وزن سبک"
+      },
+      {
+       "text": "قابل بازیافت"
+      }
+     ],
+     "showWhatsappButton": false,
+     "buttonText": ""
+    },
+    {
+     "label": "روش تولید",
+     "title": "تولید به روش دمشی",
+     "body": "پلی‌اتیلن ذوب می‌شود، داخل قالب دمیده می‌شود و شکل بطری می‌گیرد. این روش ضخامت یکنواخت و دهانه دقیق می‌دهد.",
+     "chips": [
+      {
+       "text": "ضخامت یکنواخت"
+      },
+      {
+       "text": "دهانه استاندارد"
+      },
+      {
+       "text": "تولید انبوه"
+      }
+     ],
+     "showWhatsappButton": false,
+     "buttonText": ""
+    },
+    {
+     "label": "سفارش",
+     "title": "سفارش اختصاصی",
+     "body": "رنگ، ظرفیت و درپوش را مطابق نیاز برند شما انتخاب می‌کنیم. برای شروع، نیازتان را در واتساپ بفرستید.",
+     "chips": [
+      {
+       "text": "رنگ دلخواه"
+      },
+      {
+       "text": "ظرفیت دلخواه"
+      },
+      {
+       "text": "انتخاب درپوش"
+      }
+     ],
+     "showWhatsappButton": true,
+     "buttonText": "پرسش در واتساپ"
+    }
+   ]
+  },
+  "productsSection": {
+   "heading": "محصولات",
+   "subheading": "مشخصات را ببینید و همان‌جا در واتساپ سفارش بدهید."
+  },
+  "cta": {
+   "heading": "سفارش‌تان را بفرستید",
+   "text": "نام محصول و تعداد را در واتساپ بنویسید تا قیمت و زمان تحویل را اعلام کنیم.",
+   "button": "شروع گفتگو در واتساپ"
+  },
+  "seo": {
+   "metaTitle": "ساروپل | تولیدکننده بطری و گالن پلی‌اتیلن (HDPE)",
+   "metaDescription": "تولید بطری ۵۰۰ میلی‌لیتری تا گالن ۵ لیتری از جنس HDPE برای صنایع غذایی، بهداشتی و شوینده. طراحی قالب، تولید انبوه و سفارش اختصاصی."
+  }
+ },
+ "en": {
+  "hero": {
+   "tag": "Polyethylene bottle manufacturer",
+   "title": "Plastic bottles and jerrycans for growing brands.",
+   "description": "From 500 ml bottles to 5 L jerrycans,\nmade from HDPE for food, hygiene\nand detergent industries.",
+   "steps": [
+    {
+     "text": "+ Mold design"
+    },
+    {
+     "text": "+ Production"
+    },
+    {
+     "text": "+ Delivery"
+    }
+   ],
+   "primaryButton": "View products",
+   "secondaryButton": "Order on WhatsApp"
+  },
+  "marquee": [
+   {
+    "text": "POLYETHYLENE"
+   },
+   {
+    "text": "HDPE"
+   },
+   {
+    "text": "BOTTLES"
+   },
+   {
+    "text": "JERRYCANS"
+   }
+  ],
+  "about": {
+   "heading": "About Saropel",
+   "text": "We make **polyethylene bottles** with exact capacity, even wall thickness and standard necks. [Company introduction, founding year and factory city go here.]",
+   "items": [
+    {
+     "label": "Raw material",
+     "title": "HDPE and LDPE polyethylene",
+     "body": "We use high-density polyethylene (HDPE) for rigid, durable bottles and low-density polyethylene (LDPE) for flexible products. We recommend the right material for what goes inside.",
+     "chips": [
+      {
+       "text": "Impact resistant"
+      },
+      {
+       "text": "Lightweight"
+      },
+      {
+       "text": "Recyclable"
+      }
+     ],
+     "showWhatsappButton": false,
+     "buttonText": ""
+    },
+    {
+     "label": "Process",
+     "title": "Blow molding",
+     "body": "The polyethylene is melted, blown into a mold and takes the shape of the bottle. This gives an even wall thickness and an accurate neck.",
+     "chips": [
+      {
+       "text": "Even wall thickness"
+      },
+      {
+       "text": "Standard neck"
+      },
+      {
+       "text": "Volume production"
+      }
+     ],
+     "showWhatsappButton": false,
+     "buttonText": ""
+    },
+    {
+     "label": "Orders",
+     "title": "Custom orders",
+     "body": "Choose the color, capacity and cap to fit your brand. To start, send us what you need on WhatsApp.",
+     "chips": [
+      {
+       "text": "Custom color"
+      },
+      {
+       "text": "Custom capacity"
+      },
+      {
+       "text": "Cap options"
+      }
+     ],
+     "showWhatsappButton": true,
+     "buttonText": "Ask on WhatsApp"
+    }
+   ]
+  },
+  "productsSection": {
+   "heading": "Products",
+   "subheading": "See the specs and order right away on WhatsApp."
+  },
+  "cta": {
+   "heading": "Send us your order",
+   "text": "Write the product name and quantity on WhatsApp and we'll reply with price and delivery time.",
+   "button": "Start chat on WhatsApp"
+  },
+  "seo": {
+   "metaTitle": "Saropel | HDPE Bottle and Jerrycan Manufacturer",
+   "metaDescription": "HDPE bottles from 500 ml to 5 L jerrycans for food, hygiene and detergent industries. Mold design, volume production and custom orders."
+  }
+ }
+}

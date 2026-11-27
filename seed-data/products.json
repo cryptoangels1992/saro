@@ -1,0 +1,530 @@
+[
+ {
+  "slug": "500ml-bottle",
+  "order": 1,
+  "fa": {
+   "name": "بطری ۵۰۰ میلی‌لیتری",
+   "summary": "بطری گردن‌باریک برای نوشیدنی، شوینده و مواد بهداشتی.",
+   "description": "این بطری از پلی‌اتیلن HDPE دمیده می‌شود و برای بسته‌بندی مایعات کم‌غلظت مناسب است. دهانه ۲۸ میلی‌متری با درپوش‌های رایج سازگار است و بدنه سبک، حمل و پر کردن را ساده می‌کند. [توضیح تکمیلی محصول را اینجا اضافه کنید.]",
+   "badge": "پرفروش",
+   "specs": [
+    {
+     "label": "جنس",
+     "value": "HDPE",
+     "showOnCard": true
+    },
+    {
+     "label": "ظرفیت",
+     "value": "۵۰۰ میلی‌لیتر",
+     "showOnCard": true
+    },
+    {
+     "label": "قطر دهانه",
+     "value": "۲۸ میلی‌متر",
+     "showOnCard": true
+    },
+    {
+     "label": "وزن",
+     "value": "[۲۵ گرم]",
+     "showOnCard": true
+    },
+    {
+     "label": "ارتفاع",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "ضخامت دیواره",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "رنگ‌ها",
+     "value": "شیری، طبیعی",
+     "showOnCard": true
+    },
+    {
+     "label": "نوع درپوش",
+     "value": "درپوش پیچی",
+     "showOnCard": false
+    },
+    {
+     "label": "بسته‌بندی",
+     "value": "[کارتن]",
+     "showOnCard": false
+    },
+    {
+     "label": "حداقل سفارش",
+     "value": "[۵۰۰۰ عدد]",
+     "showOnCard": true
+    }
+   ],
+   "applications": [
+    {
+     "text": "نوشیدنی"
+    },
+    {
+     "text": "مواد شوینده"
+    },
+    {
+     "text": "محصولات بهداشتی"
+    }
+   ],
+   "features": [
+    {
+     "text": "وزن سبک و حمل آسان"
+    },
+    {
+     "text": "ضخامت یکنواخت دیواره"
+    },
+    {
+     "text": "سازگار با درپوش‌های رایج"
+    }
+   ],
+   "whatsappMessage": "سفارش بطری ۵۰۰ میلی‌لیتری",
+   "seo": {
+    "metaTitle": "بطری ۵۰۰ میلی‌لیتری | ساروپل",
+    "metaDescription": "بطری گردن‌باریک برای نوشیدنی، شوینده و مواد بهداشتی."
+   }
+  },
+  "en": {
+   "name": "500 ml bottle",
+   "summary": "Narrow-neck bottle for beverages, detergents and hygiene products.",
+   "description": "This bottle is blow-molded from HDPE and suits low-viscosity liquids. The 28 mm neck fits common caps, and the light body makes filling and handling easy. [Add further product details here.]",
+   "badge": "Best seller",
+   "specs": [
+    {
+     "label": "Material",
+     "value": "HDPE",
+     "showOnCard": true
+    },
+    {
+     "label": "Capacity",
+     "value": "500 ml",
+     "showOnCard": true
+    },
+    {
+     "label": "Neck diameter",
+     "value": "28 mm",
+     "showOnCard": true
+    },
+    {
+     "label": "Weight",
+     "value": "[25 g]",
+     "showOnCard": true
+    },
+    {
+     "label": "Height",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "Wall thickness",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "Colors",
+     "value": "Milky, natural",
+     "showOnCard": true
+    },
+    {
+     "label": "Cap type",
+     "value": "Screw cap",
+     "showOnCard": false
+    },
+    {
+     "label": "Packaging",
+     "value": "[Carton]",
+     "showOnCard": false
+    },
+    {
+     "label": "Min. order",
+     "value": "[5,000 pcs]",
+     "showOnCard": true
+    }
+   ],
+   "applications": [
+    {
+     "text": "Beverages"
+    },
+    {
+     "text": "Detergents"
+    },
+    {
+     "text": "Hygiene products"
+    }
+   ],
+   "features": [
+    {
+     "text": "Light and easy to carry"
+    },
+    {
+     "text": "Even wall thickness"
+    },
+    {
+     "text": "Fits common caps"
+    }
+   ],
+   "whatsappMessage": "I'd like to order the 500 ml bottle",
+   "seo": {
+    "metaTitle": "500 ml bottle | Saropel",
+    "metaDescription": "Narrow-neck bottle for beverages, detergents and hygiene products."
+   }
+  },
+  "bottleShape": "b1",
+  "accentColor": "#E3B53C"
+ },
+ {
+  "slug": "1l-wide-mouth-bottle",
+  "order": 2,
+  "fa": {
+   "name": "بطری دهان‌گشاد ۱ لیتری",
+   "summary": "دهانه بزرگ برای پرکردن و تخلیه آسان مواد غلیظ و جامد.",
+   "description": "دهانه ۴۸ میلی‌متری این بطری پرکردن و تخلیه مواد غلیظ را ساده می‌کند. بدنه HDPE ضخامت یکنواخت دارد و در رنگ‌های مختلف سفارش داده می‌شود. [توضیح تکمیلی محصول را اینجا اضافه کنید.]",
+   "badge": "",
+   "specs": [
+    {
+     "label": "جنس",
+     "value": "HDPE",
+     "showOnCard": true
+    },
+    {
+     "label": "ظرفیت",
+     "value": "۱ لیتر",
+     "showOnCard": true
+    },
+    {
+     "label": "قطر دهانه",
+     "value": "۴۸ میلی‌متر",
+     "showOnCard": true
+    },
+    {
+     "label": "وزن",
+     "value": "[۴۵ گرم]",
+     "showOnCard": true
+    },
+    {
+     "label": "ارتفاع",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "ضخامت دیواره",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "رنگ‌ها",
+     "value": "شیری، آبی",
+     "showOnCard": true
+    },
+    {
+     "label": "نوع درپوش",
+     "value": "درپوش پیچی دهان‌گشاد",
+     "showOnCard": false
+    },
+    {
+     "label": "بسته‌بندی",
+     "value": "[کارتن]",
+     "showOnCard": false
+    },
+    {
+     "label": "حداقل سفارش",
+     "value": "[۳۰۰۰ عدد]",
+     "showOnCard": true
+    }
+   ],
+   "applications": [
+    {
+     "text": "شوینده‌ها"
+    },
+    {
+     "text": "روغن و روان‌کار"
+    },
+    {
+     "text": "مواد شیمیایی خانگی"
+    }
+   ],
+   "features": [
+    {
+     "text": "دهانه بزرگ برای پرکردن آسان"
+    },
+    {
+     "text": "مناسب مواد غلیظ"
+    },
+    {
+     "text": "بدنه مقاوم"
+    }
+   ],
+   "whatsappMessage": "سفارش بطری دهان‌گشاد ۱ لیتری",
+   "seo": {
+    "metaTitle": "بطری دهان‌گشاد ۱ لیتری | ساروپل",
+    "metaDescription": "دهانه بزرگ برای پرکردن و تخلیه آسان مواد غلیظ و جامد."
+   }
+  },
+  "en": {
+   "name": "1 L wide-mouth bottle",
+   "summary": "Wide opening for easy filling and emptying of thick or solid contents.",
+   "description": "The 48 mm neck makes filling and emptying thick contents easy. The HDPE body has an even wall thickness and can be ordered in different colors. [Add further product details here.]",
+   "badge": "",
+   "specs": [
+    {
+     "label": "Material",
+     "value": "HDPE",
+     "showOnCard": true
+    },
+    {
+     "label": "Capacity",
+     "value": "1 L",
+     "showOnCard": true
+    },
+    {
+     "label": "Neck diameter",
+     "value": "48 mm",
+     "showOnCard": true
+    },
+    {
+     "label": "Weight",
+     "value": "[45 g]",
+     "showOnCard": true
+    },
+    {
+     "label": "Height",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "Wall thickness",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "Colors",
+     "value": "Milky, blue",
+     "showOnCard": true
+    },
+    {
+     "label": "Cap type",
+     "value": "Wide-mouth screw cap",
+     "showOnCard": false
+    },
+    {
+     "label": "Packaging",
+     "value": "[Carton]",
+     "showOnCard": false
+    },
+    {
+     "label": "Min. order",
+     "value": "[3,000 pcs]",
+     "showOnCard": true
+    }
+   ],
+   "applications": [
+    {
+     "text": "Detergents"
+    },
+    {
+     "text": "Oils and lubricants"
+    },
+    {
+     "text": "Household chemicals"
+    }
+   ],
+   "features": [
+    {
+     "text": "Wide opening for easy filling"
+    },
+    {
+     "text": "Suits thick contents"
+    },
+    {
+     "text": "Sturdy body"
+    }
+   ],
+   "whatsappMessage": "I'd like to order the 1 L wide-mouth bottle",
+   "seo": {
+    "metaTitle": "1 L wide-mouth bottle | Saropel",
+    "metaDescription": "Wide opening for easy filling and emptying of thick or solid contents."
+   }
+  },
+  "bottleShape": "b2",
+  "accentColor": "#F4F1EA"
+ },
+ {
+  "slug": "5l-jerrycan",
+  "order": 3,
+  "fa": {
+   "name": "گالن ۵ لیتری دسته‌دار",
+   "summary": "گالن مقاوم با دسته ارگونومیک برای حمل و نگهداری راحت.",
+   "description": "گالن ۵ لیتری با دسته یکپارچه برای حمل و نگهداری مایعات در حجم بالاتر طراحی شده است. جنس HDPE آن در برابر ضربه مقاوم است. [توضیح تکمیلی محصول را اینجا اضافه کنید.]",
+   "badge": "",
+   "specs": [
+    {
+     "label": "جنس",
+     "value": "HDPE",
+     "showOnCard": true
+    },
+    {
+     "label": "ظرفیت",
+     "value": "۵ لیتر",
+     "showOnCard": true
+    },
+    {
+     "label": "قطر دهانه",
+     "value": "۳۸ میلی‌متر",
+     "showOnCard": true
+    },
+    {
+     "label": "وزن",
+     "value": "[۲۰۰ گرم]",
+     "showOnCard": true
+    },
+    {
+     "label": "ارتفاع",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "ضخامت دیواره",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "رنگ‌ها",
+     "value": "شیری، سفید",
+     "showOnCard": true
+    },
+    {
+     "label": "نوع درپوش",
+     "value": "درپوش پیچی",
+     "showOnCard": false
+    },
+    {
+     "label": "بسته‌بندی",
+     "value": "[کارتن]",
+     "showOnCard": false
+    },
+    {
+     "label": "حداقل سفارش",
+     "value": "[۱۰۰۰ عدد]",
+     "showOnCard": true
+    }
+   ],
+   "applications": [
+    {
+     "text": "شوینده صنعتی"
+    },
+    {
+     "text": "روغن"
+    },
+    {
+     "text": "آب و مایعات"
+    }
+   ],
+   "features": [
+    {
+     "text": "دسته ارگونومیک"
+    },
+    {
+     "text": "مقاوم در برابر ضربه"
+    },
+    {
+     "text": "مناسب حمل و نگهداری"
+    }
+   ],
+   "whatsappMessage": "سفارش گالن ۵ لیتری",
+   "seo": {
+    "metaTitle": "گالن ۵ لیتری دسته‌دار | ساروپل",
+    "metaDescription": "گالن مقاوم با دسته ارگونومیک برای حمل و نگهداری راحت."
+   }
+  },
+  "en": {
+   "name": "5 L jerrycan with handle",
+   "summary": "Sturdy jerrycan with an ergonomic handle for easy carrying and storage.",
+   "description": "This 5 L jerrycan has an integrated handle for carrying and storing larger volumes of liquid. The HDPE body resists impact. [Add further product details here.]",
+   "badge": "",
+   "specs": [
+    {
+     "label": "Material",
+     "value": "HDPE",
+     "showOnCard": true
+    },
+    {
+     "label": "Capacity",
+     "value": "5 L",
+     "showOnCard": true
+    },
+    {
+     "label": "Neck diameter",
+     "value": "38 mm",
+     "showOnCard": true
+    },
+    {
+     "label": "Weight",
+     "value": "[200 g]",
+     "showOnCard": true
+    },
+    {
+     "label": "Height",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "Wall thickness",
+     "value": "[…]",
+     "showOnCard": false
+    },
+    {
+     "label": "Colors",
+     "value": "Milky, white",
+     "showOnCard": true
+    },
+    {
+     "label": "Cap type",
+     "value": "Screw cap",
+     "showOnCard": false
+    },
+    {
+     "label": "Packaging",
+     "value": "[Carton]",
+     "showOnCard": false
+    },
+    {
+     "label": "Min. order",
+     "value": "[1,000 pcs]",
+     "showOnCard": true
+    }
+   ],
+   "applications": [
+    {
+     "text": "Industrial detergents"
+    },
+    {
+     "text": "Oils"
+    },
+    {
+     "text": "Water and liquids"
+    }
+   ],
+   "features": [
+    {
+     "text": "Ergonomic handle"
+    },
+    {
+     "text": "Impact resistant"
+    },
+    {
+     "text": "Easy to carry and store"
+    }
+   ],
+   "whatsappMessage": "I'd like to order the 5 L jerrycan",
+   "seo": {
+    "metaTitle": "5 L jerrycan with handle | Saropel",
+    "metaDescription": "Sturdy jerrycan with an ergonomic handle for easy carrying and storage."
+   }
+  },
+  "bottleShape": "b3",
+  "accentColor": "#E3B53C"
+ }
+]
